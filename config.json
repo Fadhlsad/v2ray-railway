@@ -1,0 +1,1 @@
+{"inbounds":[{"port":10000,"protocol":"vless","settings":{"clients":[{"flow":"","id":"65353648-cc8e-47a6-a5ab-278a19b04241"}],"decryption":"none"},"streamSettings":{"network":"ws","wsSettings":{"path":"/vless"}}}],"log":{"loglevel":"warning"},"outbounds":[{"protocol":"freedom","tag":"direct"},{"protocol":"blackhole","tag":"blocked"}]}
